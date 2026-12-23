@@ -180,7 +180,7 @@ int run_operator(const Config &config, const std::string &sphere_dat,
   }
 
 
-  // Bembel works in the e^{-iωt} convention; conjugate to match e^{+iωt}.
+  // Bembel works in the e^{+iωt} convention; conjugate to match our e^{-iωt}.
   Es_all = Es_all.conjugate();
 
   write_complex_matrix("out/Es_all.dat", Es_all);
